@@ -1,0 +1,1269 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="APICaller">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 1491266063 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>KI API-Suche Einrichtung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Discovery Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1491266063 - Field 3687300662 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Version</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Discovery Setup - Field API Version - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1491266063 - Field 1765041494 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Azure Endpoint</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Discovery Setup - Field Azure Endpoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1491266063 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Discovery Setup - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1491266063 - Field 3159702659 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deployment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Discovery Setup - Field Deployment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1491266063 - Field 1750116091 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Secret Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Discovery Setup - Field Secret Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finanz-Chat Ergebnis</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 544378063 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Finding</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field AI Finding - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 926187333 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field AI Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 636392376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 3702373668 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Category</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Category - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 1171137197 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Customer Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 4190130733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Customer No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 4085727052 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Due Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Due Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 3276221047 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Erwarteter Lagerwert (MW)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Expected Cost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Artikelnr.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 2161572060 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Lagerort</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Location Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 2704404533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bestand</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 3083556976 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reference No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Reference No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3322084001 - Field 1920046521 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Basiseinheit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AI Finance Chat Result - Field Unit of Measure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1931153532 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Feld-Zuordnung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Field - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1931153532 - Field 1881355371 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Column Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Field - Field Column Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1931153532 - Field 2871728185 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Config Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Field - Field Config Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1931153532 - Field 2891538263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enabled</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Field - Field Enabled - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1931153532 - Field 1800821239 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>JSON Path</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Field - Field JSON Path - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1931153532 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Field - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Konfiguration</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 396585038 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Search Prompt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field AI Search Prompt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 2383919764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Key Header</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field API Key Header - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 2722158932 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Auth Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Auth Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 2517242498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Base URL</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Base URL - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 1303376715 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Content Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Content Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 2891538263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enabled</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Enabled - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 2695595997 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Endpoint</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Endpoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 2341877825 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Http Method</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Http Method - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 2463770763 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Request Body</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Request Body - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 466572086 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Result Root Path</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Result Root Path - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 1750116091 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Secret Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Secret Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3390974711 - Field 2994142618 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Username</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Header - Field Username - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 892436111 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Parameter</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Param - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 892436111 - Field 2871728185 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Config Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Param - Field Config Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 892436111 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Param - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 892436111 - Field 2961552353 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Param - Field Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 892436111 - Field 1878130204 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Param - Field Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 892436111 - Field 1131619133 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Config Param - Field Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4027309586 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Ergebnis</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Header - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4027309586 - Field 2871728185 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Config Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Header - Field Config Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4027309586 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Header - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4027309586 - Field 2852966117 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Error Message</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Header - Field Error Message - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4027309586 - Field 395204658 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executed At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Header - Field Executed At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4027309586 - Field 320896088 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>HTTP Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Header - Field HTTP Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4027309586 - Field 932317205 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Response Body</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Header - Field Response Body - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4027309586 - Field 1544179739 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Row Count</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Header - Field Row Count - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4027309586 - Field 3878926381 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Success</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Header - Field Success - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 779566777 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Ergebniszeile</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Line - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 779566777 - Field 1881355371 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Column Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Line - Field Column Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 779566777 - Field 1389794395 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Column No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Line - Field Column No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 779566777 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Line - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 779566777 - Field 330668364 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Full Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Line - Field Full Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 779566777 - Field 2782707039 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Row No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Line - Field Row No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 779566777 - Field 1131619133 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table API Result Line - Field Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 477974803 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OCR Einrichtung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table OCR Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 477974803 - Field 3690324389 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analyzer ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table OCR Setup - Field Analyzer ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 477974803 - Field 3687300662 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Version</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table OCR Setup - Field API Version - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 477974803 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table OCR Setup - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 477974803 - Field 2695595997 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Endpoint</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table OCR Setup - Field Endpoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 477974803 - Field 1750116091 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Secret Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table OCR Setup - Field Secret Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 550696087 - Field 39585143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Direction</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Scanner Movement - Field Direction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 550696087 - Field 486908828 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Scanner Movement - Field Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 550696087 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Scanner Movement - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 550696087 - Field 2161572060 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Location Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Scanner Movement - Field Location Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 550696087 - Field 1964822230 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted By</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Scanner Movement - Field Posted By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 550696087 - Field 3710982960 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Scanner Movement - Field Posting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 550696087 - Field 2704404533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Scanner Movement - Field Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 550696087 - Field 2928927360 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Request Id</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Scanner Movement - Field Request Id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 636392376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3702373668 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Category</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Category - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3453282629 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commodity</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Commodity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 689242118 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Company Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3997336476 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Company Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2292651409 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Contract ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3750101343 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Account Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Cost Account Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 196509899 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Account Number</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Cost Account Number - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3557118846 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Account Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Cost Account Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1856816140 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Country</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Country - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 92509699 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data Warnings</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Data Warnings - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 580412389 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Document Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3983800699 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Extracted At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Extracted At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 4274826855 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Account</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field G/L Account - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3501934016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>GL Account Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field GL Account Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3948103970 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Incoterms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Incoterms - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3143542455 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Invoice Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 4079804242 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Currency</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Invoice Currency - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1466558203 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Line Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Invoice Line Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 720388608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Line Number</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Invoice Line Number - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2687537902 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Number</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Invoice Number - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3959782591 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Posting Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Invoice Posting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1998014659 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Local Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Local Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2434136014 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Local Currency</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Local Currency - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2122508677 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Material Category</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Material Category - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3499048607 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Material Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Material Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1753120296 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Material Group</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Material Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2798128597 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Material Group Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Material Group Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2890801594 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Material ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Material ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1782093709 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Material Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Material Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1950729902 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Net Price</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Net Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3724343034 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Payment Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3566004263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Method</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Payment Method - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2614209089 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Plant</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Plant - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2022406036 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Plant Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Plant Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2064303977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PO Line Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field PO Line Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1830168038 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PO Line Number</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field PO Line Number - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1183315192 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PO Number</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field PO Number - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2799073004 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PO Payment terms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field PO Payment terms - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2960574539 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Posted Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3710982960 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Posting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 399799396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Profit Center Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Profit Center Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2633800222 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Profit Center Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Profit Center Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2704404533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1818325704 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Refresh Batch ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Refresh Batch ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 1430222053 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Segment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Segment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2860021883 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sub-Category</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Sub-Category - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2937233469 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Price </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Unit Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3140757314 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>UOM Invoice</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field UOM Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3881224700 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>UOM PO</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field UOM PO - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 2264416417 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>USD Amount Available</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field USD Amount Available - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3038868539 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Vendor ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3119688693 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Vendor Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 936747397 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vendor Payment terms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field Vendor Payment terms - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 710326300 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>WBS Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field WBS Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1303652042 - Field 3752825628 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>WBS Element</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Invoice Row - Field WBS Element - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 3785632100 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Category Dimension</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Category Dimension - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 3212425781 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Commodity Dimension</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Commodity Dimension - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 689242118 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Company Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Company Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 1537484422 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract Dimension</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Contract Dimension - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 501867714 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Convert to USD</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Convert to USD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 1087721870 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Account Dimension</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Cost Account Dimension - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 383703518 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Account Type Dimension</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Cost Account Type Dimension - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 2649176925 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 2871713054 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Job Queue Through Today</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Job Queue Through Today - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 4011884662 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Refresh At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Last Refresh At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 2389054293 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Row Count</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Last Row Count - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 67929987 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PO Invoices Only</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field PO Invoices Only - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 1402937991 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Profit Center Dimension</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Profit Center Dimension - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 1445443349 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Segment Dimension</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Segment Dimension - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 1416271845 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment Method as Incoterms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Shipment Method as Incoterms - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 474480784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 22340336 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subcategory Dimension</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field Subcategory Dimension - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2840494670 - Field 858150826 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>WBS Dimension</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Spendcube Setup - Field WBS Dimension - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1491266063 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>KI API-Suche Einrichtung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Discovery Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1491266063 - Control 3850558471 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Azure OpenAI</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Discovery Setup - Control AzureOpenAI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1491266063 - Control 1765041494 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ressourcen-URL, z.B. https://&lt;resource&gt;.openai.azure.com</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Discovery Setup - Control Azure Endpoint - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1491266063 - Control 3159702659 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name des bereitgestellten Chat-Modells</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Discovery Setup - Control Deployment - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1491266063 - Control 2763468605 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API-Schlüssel</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Discovery Setup - Control SecretText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finanz-Chat</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Control 3050346346 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Frage an den Finanz-Chat</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Control Chat - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Control 3901311521 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Umsatz-Zeitraum</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Control AnalysisPeriod - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Control 2853286163 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Zusammenfassung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Control AnswerText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Control 1775670023 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Maximale Detailzeilen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Control MaxRows - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Control 1383831621 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Zum Beispiel: Welche Rechnungen sind offen? Wie hoch ist der Bestand von Artikel 1000? Wie hoch ist der Lagerwert? Welche Artikel haben keinen Bestand?</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Control QuestionText - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Control 1383831621 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deine Frage</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Control QuestionText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Control 551142050 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ergebnisliste</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Control ResultPart - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Action 1013468433 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finanzdaten mit Azure auswerten</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Action AnalyzeFinanceWithAzure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3026844066 - Action 2552309089 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Frage senden</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AI Finance Chat - Action AskQuestion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Konfiguration</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 1825374742 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>KI API-Suche</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control AIDiscovery - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 396585038 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Beschreibe die benötigten Informationen. Die KI sucht passende öffentliche APIs.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control AI Search Prompt - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 396585038 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gesuchte Information</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control AI Search Prompt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 486669812 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Authentifizierung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control Authentication - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 2763468605 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Passwort / Token / API-Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control SecretText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 2877090935 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Feld-Zuordnung (leer = alle Felder speichern)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control FieldPart - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Allgemein</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 466572086 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>JSON-Pfad zum Array/Objekt mit den Daten, z.B. value oder data.items. Leer = Wurzel.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control Result Root Path - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 2062386100 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Parameter (Query / Header)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control ParamPart - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 3351914939 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Request-Body</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control Request - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 2297243455 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Request-Body, z.B. JSON. Mehrere Zeilen sind moeglich.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control BodyText - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Control 2297243455 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Body</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Control BodyText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 2672556262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Ergebnisse</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action Results - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 791189215 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>KI-Suche einrichten</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action AIDiscoverySetup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 3670371554 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finanz-Chat öffnen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action AIFinanceChat - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 2468276156 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Zerlegt die zuletzt erfolgreich abgerufene Antwort vollstaendig in einzelne Pfade und legt sie in der Feld-Zuordnung an.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action BuildFieldMapping - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 2468276156 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Felder aus Antwort zerlegen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action BuildFieldMapping - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 2311911961 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Konfiguration kopieren</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action CopyConfig - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 1561766673 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ausfuehren</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action Execute - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 858411288 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Öffentliche API suchen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action FindPublicAPI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 768677766 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dokument per OCR lesen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action OCRReadFile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 754717010 - Action 1063939995 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OCR einrichten</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Card - Action OCRSetup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 318380553 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Konfiguration kopieren</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Copy - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 318380553 - Control 3680692739 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Neuer Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Copy - Control NewCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 318380553 - Control 241600246 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Neue Beschreibung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Copy - Control NewDescription - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1339834813 - Control 1800821239 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pfad relativ zum einzelnen Datensatz, z.B. id oder address.city</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config Fields - Control JSON Path - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2696600916 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Konfigurationen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2696600916 - Action 2672556262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ergebnisse</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config List - Action Results - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2696600916 - Action 1129186836 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Spendcube PO Invoice Extraction</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config List - Action SpendcubeExtraction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2696600916 - Action 2311911961 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Konfiguration kopieren</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Config List - Action CopyConfig - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1851020695 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vorschau</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Line Preview - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1851020695 - Control 1120300281 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Wert</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Line Preview - Control PreviewText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 912689776 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Ergebniszeilen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Lines - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 912689776 - Control 1131619133 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Anklicken, um den gesamten Wert anzuzeigen.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Lines - Control Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912689776 - Control 1199919051 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vorschau</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Lines - Control ValuePreview - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 912689776 - Action 3215386281 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Wert herunterladen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Lines - Action DownloadValue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 912689776 - Action 2737459868 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gesamten Wert anzeigen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Lines - Action ShowValue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2441615293 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Ergebnisse</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2441615293 - Action 3471137671 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Zeilen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result List - Action Lines - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2441615293 - Action 1029354209 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rohantwort herunterladen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result List - Action DownloadResponse - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2383662326 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Wert</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2383662326 - Control 3123527090 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Feld</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Value - Control Info - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2383662326 - Control 3540548176 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Wert</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Value - Control ValueGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2383662326 - Control 2484771274 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Wert</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Value - Control FullText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2383662326 - Action 3215386281 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Als Datei herunterladen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page API Result Value - Action DownloadValue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 477974803 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OCR Einrichtung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page OCR Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 477974803 - Control 1541658731 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Azure Content Understanding</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page OCR Setup - Control Azure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 477974803 - Control 3690324389 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>prebuilt-read liest nur Text (OCR). prebuilt-layout liefert zusaetzlich Tabellen und Struktur.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page OCR Setup - Control Analyzer ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 477974803 - Control 2695595997 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ressourcen-URL ohne Pfad, z.B. https://&lt;resource&gt;.services.ai.azure.com</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page OCR Setup - Control Endpoint - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 477974803 - Control 2763468605 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API-Schluessel</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page OCR Setup - Control SecretText - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Spendcube PO Invoice Extraction</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 3785632100 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Category Dimension - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 3212425781 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Commodity Dimension - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 689242118 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Global Spendcube company identifier. Required before extraction.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Company Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 1537484422 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Contract Dimension - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 501867714 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Convert local amounts with BC exchange rates on the invoice posting date. Missing rates produce a warning and a blank USD Excel cell.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Convert to USD - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 1087721870 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Cost Account Dimension - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 383703518 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimension supplying the global cost-account classification. Leave blank if there is no verified mapping.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Cost Account Type Dimension - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 2649176925 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inclusive posting-date end of the refresh window. Extend this date for scheduled runs.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 2871713054 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Scheduled runs automatically advance End Date to the current calendar date, while retaining the configured Start Date.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Job Queue Through Today - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 4011884662 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Last Refresh At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 2389054293 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Last Row Count - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 67929987 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>When enabled, include only lines with a purchase order reference.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control PO Invoices Only - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 1402937991 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Profit Center Dimension - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 1445443349 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Segment Dimension - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 1416271845 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enable only when posted invoice shipment-method codes are the required Incoterms codes.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Shipment Method as Incoterms - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 474480784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inclusive posting-date start of the refresh window.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 22340336 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control Subcategory Dimension - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Control 858150826 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the mapping or review the extraction status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Control WBS Dimension - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Action 2857238821 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export template to Excel</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Action ExportExcel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Action 2899936263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Refresh invoice data</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Action RefreshData - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2840494670 - Action 2982776720 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Review extracted rows</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Spendcube Setup - Action ViewRows - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 381388071 - EnumValue 201247024 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gesamter Zeitraum</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum AI Finance Period - EnumValue AllTime - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 381388071 - EnumValue 4113880790 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Letzter Monat</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum AI Finance Period - EnumValue LastMonth - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 381388071 - EnumValue 1219381855 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Letztes Jahr</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum AI Finance Period - EnumValue LastYear - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 381388071 - EnumValue 569928554 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Aktueller Monat</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum AI Finance Period - EnumValue ThisMonth - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 381388071 - EnumValue 1290630539 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Laufendes Jahr</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum AI Finance Period - EnumValue ThisYear - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1109432909 - EnumValue 4142352379 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Abgang</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Scanner Direction - EnumValue Issue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1109432909 - EnumValue 3081714176 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Zugang</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Scanner Direction - EnumValue Receipt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 3387725903 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>API Caller</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet API CALLER - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 691475757 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mobiler Lagerscanner</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet LAGER SCANNER - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 3392650412 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Spendcube invoice extraction</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet SPENDCUBE EXTRACT - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
