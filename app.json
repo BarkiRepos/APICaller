@@ -24,6 +24,10 @@
   "features": [
     "TranslationFile"
   ],
+  "source": {
+    "commit": "3b6c9b05714aacfe45cfcab0d941cd6fba0d1665",
+    "repositoryUrl": "https://github.com/BarkiRepos/APICaller.git"
+  },
   "target": "OnPrem",
   "resourceExposurePolicy": {
     "allowDebugging": true,
